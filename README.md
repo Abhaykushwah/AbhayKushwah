@@ -13,10 +13,10 @@ Currently exploring defensive security, threat detection, and system security.
 <a href="https://www.linkedin.com/in/abhaykushwah/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin">
 </a>
-<a href="https://tryhackme.com/p/CybSecBuddy">
+<a href="https://tryhackme.com/p/TheCyberBuddy">
 <img src="https://img.shields.io/badge/TryHackMe-Profile-red">
 </a>
-<a href="https://app.hackthebox.com/profile/463566">
+<a href="https://app.hackthebox.com/users/463566">
 <img src="https://img.shields.io/badge/HackTheBox-Profile-green">
 </a>
 </p>
